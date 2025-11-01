@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyTrack</string>
+    <string name="sessions">Sessões</string>
+    <string name="statistics">Estatísticas</string>
+    <string name="new_session">Nova Sessão</string>
+    <string name="save_session">Salvar Sessão</string>
+    <string name="subject">Disciplina</string>
+    <string name="date">Data</string>
+    <string name="time">Horário</string>
+    <string name="duration_minutes">Duração (minutos)</string>
+    <string name="notes">Anotações (opcional)</string>
+    <string name="required">*</string>
+    <string name="total_in_month">Total em %s</string>
+    <string name="time_by_subject">Tempo por Disciplina</string>
+    <string name="subject_breakdown">Detalhamento por Disciplina</string>
+    <string name="hours_short">h</string>
+    <string name="minutes_short">min</string>
+    <string name="sessions_count">%d sessões</string>
+</resources>
